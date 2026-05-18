@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfbf7; /* Blanco cálido / arena */
+    color: #332211; /* Marrón oscuro para textos */
+    line-height: 1.6;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    background-color: #2e5a1c; /* Verde campo */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+}
+
+header .logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(rgba(46, 90, 28, 0.85), rgba(46, 90, 28, 0.85)), url('Moledor de sacos de abono.jpeg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 5rem 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: #e67e22; /* Naranja llamativo */
+    color: white;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-cta:hover {
+    background-color: #d35400;
+}
+
+/* ===== PRODUCTO (tarjetas) ===== */
+.producto-info {
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.producto-info h2,
+.galeria h2,
+.videos h2 {
+    color: #2e5a1c;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.grid-detalles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 5px solid #8b5a2b; /* Marrón tierra */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.tarjeta h3 {
+    color: #8b5a2b;
+    margin-bottom: 0.8rem;
+}
+
+/* ===== 🆕 GALERÍA ===== */
+.galeria {
+    background-color: #eef2ec;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.img-container {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.img-container:hover {
+    transform: translateY(-5px);
+}
+
+.img-container img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Para que todas las imágenes tengan el mismo tamaño visual */
+    display: block;
+}
+
+.img-container p {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+    color: #2e5a1c;
+    font-weight: 500;
+}
+
+/* ===== 🆕 VIDEOS ===== */
+.videos {
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.grid-videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.video-container {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.video-container h3 {
+    margin-bottom: 1rem;
+    color: #2e5a1c;
+}
+
+.video-container iframe {
+    border-radius: 4px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+.nota {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.nota a {
+    color: #2e5a1c;
+    font-weight: bold;
+}
+
+/* ===== CONTACTO ===== */
+.contacto-seccion {
+    background-color: #eef2ec;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.contacto-seccion h2 {
+    color: #2e5a1c;
+    margin-bottom: 1rem;
+}
+
+.contacto-seccion p {
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1e3a12;
+    color: #a3c299;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ADICIONAL ===== */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 0 0.5rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .grid-galeria {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .img-container img {
+        height: 150px;
+    }
+}
+.hero-img-centro {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    border-radius: 12px;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.hero h1,
+.hero p,
+.hero .btn-cta {
+    position: relative;
+    z-index: 1;
+}
